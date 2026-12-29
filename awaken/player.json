@@ -2,7 +2,7 @@
   "login": "JohnTwentyTwo",
   "level": 3,
   "overall": "D",
-  "overallPercentile": 0.48183093353303397,
+  "overallPercentile": 0.4951938528722962,
   "layout": "default",
   "class": {
     "name": "Blade Master",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 35,
+      "value": 36,
       "rank": "D",
-      "percentile": 0.42386473058907936
+      "percentile": 0.430543720595333
     },
     {
       "code": "AGI",
@@ -31,9 +31,9 @@
     },
     {
       "code": "VIT",
-      "value": 4,
+      "value": 5,
       "rank": "C",
-      "percentile": 0.6331483952649493
+      "percentile": 0.728198512785954
     },
     {
       "code": "LUK",
@@ -48,7 +48,15 @@
       "percentile": 0.7543639478096587
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "kind": "achievement",
+      "subject": "polyglot",
+      "from": "0",
+      "to": "1",
+      "at": "2026-12-29T22:41:09.445Z"
+    }
+  ],
   "achievements": [
     {
       "id": "pull-shark",
@@ -68,7 +76,7 @@
     {
       "id": "relentless",
       "tier": 0,
-      "value": 35
+      "value": 36
     },
     {
       "id": "unbroken",
@@ -88,12 +96,12 @@
     {
       "id": "weekend-warrior",
       "tier": 0,
-      "value": 3
+      "value": 2
     },
     {
       "id": "gate-opener",
       "tier": 1,
-      "value": 5
+      "value": 6
     },
     {
       "id": "raider",
@@ -112,8 +120,8 @@
     },
     {
       "id": "polyglot",
-      "tier": 0,
-      "value": 1
+      "tier": 1,
+      "value": 3
     },
     {
       "id": "star-collector",
@@ -143,7 +151,7 @@
     {
       "id": "diligent",
       "tier": 0,
-      "value": 11
+      "value": 12
     },
     {
       "id": "daily-grinder",
@@ -158,7 +166,7 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 3
+      "value": 5
     },
     {
       "id": "boss-slayer",
@@ -168,16 +176,21 @@
     {
       "id": "escape-artist",
       "tier": 0,
-      "value": 1
+      "value": 2
     },
     {
       "id": "collector",
       "tier": 0,
-      "value": 2
+      "value": 3
     }
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-29",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-12-28",
         "cleared": 0,
@@ -472,23 +485,19 @@
         "date": "2026-10-30",
         "cleared": 0,
         "total": 3
-      },
-      {
-        "date": "2026-10-29",
-        "cleared": 2,
-        "total": 3
       }
     ],
     "perfectDays": 0,
     "run": 0,
     "bestRun": 0,
-    "questsDone": 3,
+    "questsDone": 5,
     "bosses": [],
-    "escapes": 1,
+    "escapes": 2,
     "kinds": [
       "contribute",
-      "commit"
+      "commit",
+      "average"
     ]
   },
-  "syncedAt": "2026-12-29T01:01:36.018Z"
+  "syncedAt": "2026-12-29T22:41:09.445Z"
 }
